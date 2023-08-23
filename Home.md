@@ -26,4 +26,11 @@ What magic did the CLI perform to make the web app up and running? Open the fold
 
 ![image](https://github.com/sgurukrupa/just-angular/assets/6065792/dad3457b-702a-4ed8-93d6-966c613bf820)
 
-Let's go back to the `ng new` command. That command creates a new Angular project inside a folder named `booklibrary`. We will come back to what the `--prefix bk --defaults --standalone` options do. But, for now, we see that the Angular project has a project.json file that shows the npm packages installed in the project.
+Let's go back to the `ng new` command. That command creates a new Angular project inside a folder named `booklibrary`. We will come back to what the `--prefix bk --defaults --standalone` options do. But, for now, we see that the Angular project has a project.json file that defines the npm packages that the project depends on. These dependencies are:
+
+1. @angular packages
+2. rxjs, a library for using Observables
+3. zone.js for change detection
+4. dependencies for developing the application like the CLI, Typescript compiler, Jasmine unit testing tool, etc
+
+The Typescript compiler dependency has its own configuration files in the project folder, tsconfig.json and tsconfig.app.json. They store options required by the Typescript compiler when working with Angular.
