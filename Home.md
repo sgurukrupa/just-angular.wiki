@@ -33,4 +33,4 @@ Let's go back to the `ng new` command. That command creates a new Angular projec
 3. zone.js for change detection
 4. Dependencies for developing the application like the CLI, Typescript compiler, Jasmine unit testing tool, etc
 
-The Typescript compiler has its own configuration files in the project folder, tsconfig.json and tsconfig.app.json. They store options required by the Typescript compiler when working with Angular.
+The Typescript compiler has its own configuration files in the project folder, tsconfig.json and tsconfig.app.json. They store options required by the Typescript compiler, e.g., there's an option for generating source maps. Source maps allow us to debug our app in the browser's dev console with the original Typescript source code!
